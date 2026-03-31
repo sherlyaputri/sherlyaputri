@@ -4,7 +4,7 @@
   <strong>Data Engineer | Analytics Engineer | Information Systems Graduate</strong>
 </p>
 
-Saya lulusan Sistem Informasi yang berorientasi pada pemecahan masalah dengan pengalaman mendalam di bidang *backend* dan manajemen data. Saya memiliki rekam jejak dalam merancang *data pipeline*, mengeksekusi migrasi *database* skala besar, dan memvisualisasikan *insight* bisnis untuk mendukung keputusan strategis perusahaan.
+Lulusan Sistem Informasi yang berorientasi pada pemecahan masalah dengan pengalaman mendalam di bidang *backend* dan manajemen data. Saya memiliki rekam jejak dalam merancang *data pipeline*, mengeksekusi migrasi *database* skala besar, dan memvisualisasikan *insight* bisnis untuk mendukung keputusan strategis perusahaan.
 
 ---
 
