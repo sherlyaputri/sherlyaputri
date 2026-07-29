@@ -35,19 +35,8 @@ Lulusan Sistem Informasi yang berorientasi pada pemecahan masalah dengan pengala
 
 ---
 
-### 📈 Pengalaman Utama
-- **Data Engineer Intern @ Wahana Prestasi Logistik** Mengeksekusi migrasi *database* (Elasticsearch ke Apache Doris) yang meningkatkan efisiensi penyimpanan, memastikan 100% akurasi laporan, dan membangun *pipeline* modern menggunakan Airflow, Flink, dan dbt.
-- **Python Programming Teacher @ SMK Prima Unggul** Meningkatkan literasi teknologi siswa melalui perancangan modul pembelajaran Python dari konsep dasar hingga proyek terapan.
-- **Full-Stack Web Trainee** Membangun aplikasi web dinamis dengan praktik langsung merancang *frontend* (HTML/CSS/JS) dan integrasi *backend* (PHP/MySQL).
-
----
-
 ### 📫 Mari Terhubung!
-- 💼 **LinkedIn:** [linkedin.com/in/username-anda](https://www.linkedin.com/in/sherlyameliaputri/)
-- 📧 **Email:** [email.anda@gmail.com](mailto:email.sherlyaputri56@gmail.com)
-- 🌐 **Portfolio:** [link-portofolio-anda.com](https://sherlyaputri.github.io/portofolio/)
+- 💼 **LinkedIn:** [linkedin.com/in/sherlyameliaputri](https://www.linkedin.com/in/sherlyameliaputri/)
+- 📧 **Email:** [sherlyaputri56@gmail.com](mailto:email.sherlyaputri56@gmail.com)
+- 🌐 **Portfolio:** [sherly-amelia](https://sherlyaputri.github.io/portofolio/)
 
-<br>
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=USERNAME_GITHUB_ANDA&show_icons=true&theme=radium" alt="GitHub Stats" />
-</p>
