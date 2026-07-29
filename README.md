@@ -1,17 +1,12 @@
-# Hi there, I'm Sherly! 👋
+# Hi there, I'm Sherly! 
 
 <p align="left">
-  <strong>Data Engineer | Analytics Engineer | Information Systems Graduate</strong>
+  <strong>Data Engineer | System Analyst</strong>
 </p>
 
 Lulusan Sistem Informasi yang berorientasi pada pemecahan masalah dengan pengalaman mendalam di bidang *backend* dan manajemen data. Saya memiliki rekam jejak dalam merancang *data pipeline*, mengeksekusi migrasi *database* skala besar, dan memvisualisasikan *insight* bisnis untuk mendukung keputusan strategis perusahaan.
 
 ---
-
-### 🔭 Apa yang sedang saya kerjakan?
-- 💼 Saat ini magang sebagai **Data Engineer** di Wahana Prestasi Logistik.
-- 🔄 Berfokus memigrasikan *database* skala besar (Elasticsearch ke Apache Doris) dan membangun *data pipeline* terstruktur.
-- 🌐 Sedang mengembangkan *website* portofolio profesional untuk menampilkan berbagai proyek data dan web saya.
 
 ### 🛠️ Tech Stack & Tools
 **Pemrograman & Scripting**
